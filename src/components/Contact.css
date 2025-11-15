@@ -1,0 +1,28 @@
+.contact {
+  padding: 50px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #111827;
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  color: #6b7280;
+  font-size: 1.15rem;
+  margin-bottom: 25px;
+}
+
+.contact a {
+  color: #4f46e5;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.contact a:hover {
+  color: #6366f1;
+}

@@ -1,0 +1,61 @@
+.skills-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 5px 1px;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1e1e1e;
+}
+
+/* Contenedor de categorías */
+.skill-category {
+  margin-bottom: 8px;
+}
+
+.skill-category-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #5a2ea6;
+  margin-bottom: 8px;
+}
+
+/* Chips */
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.skill-chip {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #6a5acd, #8a2be2);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: default;
+}
+
+.skill-chip:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 10px rgba(138, 43, 226, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .skills-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .skill-chip {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+}
